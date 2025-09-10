@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Simple Button Example</title>
+  </head>
+  <body>
+    <button id="btn-onclick-event">Button with onClick Event</button>
+    <button id="btn-ondblclick-event">Blue</button>
+    <button id="btn-keydown-event">pink</button>
+    <button id="btn-change-event">Yellow</button>
+    <script>
+      // Select the button by its ID
+      const button = document.getElementById("btn-onclick-event");
+      const button2 = document.getElementById("btn-ondblclick-event");
+      const button3 = document.getElementById("btn-keydown-event");
+      const button4 = document.getElementById("btn-change-event");
+      // Example: log a message when the button is clicked
+      button.addEventListener("click", () => {
+        console.log("Button was clicked!");
+        alert("Button was clicked!");
+      });
+      button2.addEventListener("click", () => {
+        console.log("Button was on!");
+        alert("Button was on!");
+      });
+      button3.addEventListener("click", () => {
+        console.log("Button!");
+        alert("Button!");
+      });
+      button4.addEventListener("click", () => {
+        console.log("Buttoneleeee!");
+        alert("Buttoneleeee!");
+      });
+    </script>
+  </body>
+</html>
+```
